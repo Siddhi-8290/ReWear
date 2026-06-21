@@ -18,7 +18,7 @@ export async function apiRequest(path, options = {}) {
     ...options,
     headers: {
       'Content-Type': 'application/json',
-      ...(options.headers || {}),
+      ...(options.headers || {}), 
     },
   });
 
